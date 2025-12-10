@@ -1,0 +1,58 @@
+/* Centraliza tudo no meio da tela */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #d6e2f0;
+  font-family: sans-serif;
+}
+
+/* Card branco */
+.card {
+  background: white;
+  width: 90%;
+  max-width: 300px;
+  padding: 16px;
+  text-align: center;
+  border-radius: 1.2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Imagem */
+#IMG {
+  width: 100%;
+  border-radius: 1rem;
+}
+
+/* Título e parágrafo */
+h1 {
+  font-size: 20px;
+  color: #1f3251;
+}
+
+p {
+  font-size: 15px;
+  color: #7b879d;
+}
+
+/* Rodapé */
+.attribution {
+  position: absolute;
+  bottom: 10px;
+  font-size: 11px;
+  text-align: center;
+  width: 100%;
+}
+
+@media (max-width: 375px) {
+  h1 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
+
